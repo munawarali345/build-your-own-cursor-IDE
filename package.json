@@ -1,0 +1,19 @@
+{
+  "name": "Build your own Cursor IDE",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.2",
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "groq-sdk": "^0.37.0",
+    "readline-sync": "^1.4.10"
+  }
+}
